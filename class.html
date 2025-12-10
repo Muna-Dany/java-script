@@ -1,0 +1,41 @@
+<DOCTYPE html lang "en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,initial-scale 1.0">
+        <title>
+            test
+        </title>
+    </head>
+    <body>
+        <h1>Welcome to class</h1>
+        Enter your name: <input type="text" id="inputname" onchange="heart()">
+        <p>We mmust have our holiday oh</p>
+
+        <script>
+            function heart() {
+        const z = document.getElementById("inputname");
+        z.value = z.value.toUpperCase();
+            }
+
+    function mOver(obj){
+            obj.style.backgroundcolor= "purple";
+                obj.innerHTML="God help us oh"
+            }
+
+            function mOut(obj){
+                obj.style.backgroundcolor= "green";
+                obj.innerHTML="Amen"
+            }
+        </script>
+
+        <div style="background-color: aqua; width:70px; height: 15px; padding: 40px;"
+            onmouseover="mOver(this);"onmouseout="mOut(this)"
+            >Mouse Over me
+        </div>
+
+        <div style="background-color: aqua; width:70px; height: 15px; padding: 40px;"
+            onmousedown="mOver(this);"onmouseup="mOut(this)"
+            >Mouse Over me
+        </div>
+         

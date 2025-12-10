@@ -1,0 +1,44 @@
+<DOCTYPE html lang "en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,initial-scale 1.0">
+        <title>
+            test
+        </title>
+    </head>
+    <body>
+    
+<div style="background-color: aqua; width:70px; height: 15px; padding: 40px;"
+            onmousedown="mOver(this);"onmouseup="mOut(this)"
+            >Mouse Over me
+
+            <h1>Welcome to event listener</h1>
+
+        <button id="mybtn">Try it</button>
+        
+        </div>
+
+
+        <script>
+            function mOver(obj){
+                obj.style.backgroundColor= "burlywood";
+                obj.innerHTML="God help us oh"
+            }
+
+            function mOut(obj){
+                obj.style.backgroundColor= "beige";
+                obj.innerHTML="Amen"
+            }
+
+            document.getElementById("mybtn").addEventListener("click",function(){
+                alert("Buttin clicked!");
+            })
+
+            function myFunction(){
+                alert("Button clicked using HTML attribute!");
+            }
+        </script>
+
+    </body>
+         

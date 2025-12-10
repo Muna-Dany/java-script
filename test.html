@@ -1,0 +1,60 @@
+<DOCTYPE html lang "en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,initial-scale 1.0">
+        <title>
+            test
+        </title>
+    </head>
+    <body>
+            <input id="a" type=""number>
+            <input id="b" type=""number>
+
+            <button onclick ="addition()" id ="add">+</button>
+            <button onclick="subtraction()" id ="sub">-</button>
+            <button onclick="division()" id ="div">/</button>
+            <button onclick="multiplication()" id="mut">*</button>
+
+            <h3 id="answer"></h3>
+            <br> 
+            <h2 onclick="this.innerHTML= 'oops'">Click here to see</h2>
+            <h3 onclick="this.innerHTML='yeah maan'">Hello</h3>   
+            <button id="btn">try this</button>
+
+            <script>
+
+                const changeText=document.getElementById("hello")
+                document.getElementById("btn").onclick = function() {
+                    alert("Button Clicked");
+                }
+
+                function addition (){
+                    let num1 = Number(document.getElementById("a").value);
+                    let num2 = Number(document.getElementById("b").value);
+                    document.getElementById("answer").innerHTML = num1 + num2;
+                }
+
+                function subtraction (){
+                    let num1 = Number(document.getElementById("a").value);
+                    let num2 = Number(document.getElementById("b").value);
+                    document.getElementById("answer").innerHTML = num1 -  num2;
+                }
+
+                function division (){
+                    let num1 = Number(document.getElementById("a").value);
+                    let num2 = Number(document.getElementById("b").value);
+                    document.getElementById("answer").innerHTML = num1 / num2;
+                }
+
+                function multiplication (){
+                    let num1 = Number(document.getElementById("a").value);
+                    let num2 = Number(document.getElementById("b").value);
+                    document.getElementById("answer").innerHTML = num1 * num2;
+                }
+
+
+            </script>
+            
+    </body>
+</DOCTYPE>
